@@ -93,3 +93,36 @@
 ![t10](img2/t10.png) 
 
 13. Запушим на удаленный репо ветку
+
+
+                -------------------**Ветки и ff-merge**-----------------------
+
+1. Создаем файл  greeting.txt, проиндексируем и закоммитим. Добавим в него слово `hello`                                                             
+![tt1](img2/tt1.png) 
+2. Создаем ветку с именем feature/uppercase и переключимся на неё. Смотрим `git status`.
+![tt2](img2/tt2.png) 
+
+3. Отредактируем greeting.txt, чтобы он содержал приветствие в верхнем
+регистре (HELLO). Добавим файл greeting.txt и закоммитим
+![tt3](img2/tt3.png) 
+
+4. Вывод `git branch`: список веток (* feature/uppercase, main, mybranch), активная отмечена звёздочкой *
+![tt4](img2/tt4.png) 
+
+5. Вывод `git log --oneline --graph –all`: ветка feature/uppercase находится на 1 коммит впереди mybranch
+![tt5](img2/tt5.png)
+
+6. Переключаемся на ветку mybranch, смотрим содержимое файла greeting.txt.
+![tt6](img2/tt6.png)
+
+7. Сравниваем ветки mybranch и feature/uppercase: показывает замену -hello на +HELLO
+![tt7](img2/tt7.png)
+
+8. Объединяем ветки и снова проверим greeting.txt: теперь выводит HELLO. Удаляем ветку feature/uppercase
+![tt8](img2/tt8.png)
+
+9. Смержим ветку mybranch в master (git merge), cмотрим граф компонентов
+![tt9](img2/tt9.png)
+
+11. Запушим изменения ветки master на удаленный репо
+
